@@ -87,22 +87,6 @@
     <priority>0.7</priority>
   </url>
 
-  <url>
-    <loc>https://francochacon.github.io/chemical-storage-platform</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://francochacon.github.io/chemical-storage-platform" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://francochacon.github.io/es/chemical-storage-platform" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://francochacon.github.io/chemical-storage-platform" />
-    <changefreq>yearly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://francochacon.github.io/es/chemical-storage-platform</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://francochacon.github.io/chemical-storage-platform" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://francochacon.github.io/es/chemical-storage-platform" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://francochacon.github.io/chemical-storage-platform" />
-    <changefreq>yearly</changefreq>
-    <priority>0.7</priority>
-  </url>
 
   <url>
     <loc>https://francochacon.github.io/mining-exports-dashboard</loc>
@@ -138,21 +122,5 @@
     <priority>0.7</priority>
   </url>
 
-  <url>
-    <loc>https://francochacon.github.io/waste-valorization-kpi</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://francochacon.github.io/waste-valorization-kpi" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://francochacon.github.io/es/waste-valorization-kpi" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://francochacon.github.io/waste-valorization-kpi" />
-    <changefreq>yearly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://francochacon.github.io/es/waste-valorization-kpi</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://francochacon.github.io/waste-valorization-kpi" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://francochacon.github.io/es/waste-valorization-kpi" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://francochacon.github.io/waste-valorization-kpi" />
-    <changefreq>yearly</changefreq>
-    <priority>0.7</priority>
-  </url>
 
 </urlset>

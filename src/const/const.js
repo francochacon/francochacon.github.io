@@ -457,22 +457,6 @@ export const projects = {
       tags: projectReports.en.project1.pills,
       technologies: [{ icon: IconKeys.powerbi }],
     },
-    {
-      images: projectReports.en.project4.images,
-      title: projectReports.en.project4.title,
-      link: "waste-valorization-kpi",
-      description: projectReports.en.project4.description,
-      tags: projectReports.en.project4.pills,
-      technologies: [{ icon: IconKeys.powerbi }],
-    },
-    {
-      images: projectReports.en.project5.images,
-      title: projectReports.en.project5.title,
-      link: "chemical-storage-platform",
-      description: projectReports.en.project5.description,
-      tags: projectReports.en.project5.pills,
-      technologies: [{ icon: IconKeys.powerbi }],
-    },
   ],
   es: [
     {
@@ -500,22 +484,6 @@ export const projects = {
       description:
         "Reporte en Power BI que mapea los proyectos mineros metalíferos y de litio de Argentina por provincia, tipo de mineral y etapa de desarrollo. Identifica los principales clústeres de producción en Salta, San Juan y Santa Cruz con KPIs visuales y filtros drill-down.",
       tags: projectReports.es.project1.pills,
-      technologies: [{ icon: IconKeys.powerbi }],
-    },
-    {
-      images: projectReports.es.project4.images,
-      title: projectReports.es.project4.title,
-      link: "waste-valorization-kpi",
-      description: projectReports.es.project4.description,
-      tags: projectReports.es.project4.pills,
-      technologies: [{ icon: IconKeys.powerbi }],
-    },
-    {
-      images: projectReports.es.project5.images,
-      title: projectReports.es.project5.title,
-      link: "chemical-storage-platform",
-      description: projectReports.es.project5.description,
-      tags: projectReports.es.project5.pills,
       technologies: [{ icon: IconKeys.powerbi }],
     },
   ],
